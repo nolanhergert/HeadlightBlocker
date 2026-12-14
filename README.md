@@ -105,6 +105,8 @@ For background on nighttime headlight glare more generally, CBS News also covere
 
 This project is deliberately open-ended. Alternative technical approaches, relevant prior art, useful references, and criticism are all welcome.
 
+See [what the glare interviews suggest](docs/glare-research.md) for early observations and two proposed tests.
+
 For day-to-day experiments and project history, see the [project wiki](https://github.com/nolanhergert/HeadlightBlocker/wiki).
 
 The wiki is not a polished narrative. It is closer to a lab notebook: incomplete experiments, abandoned ideas, intermediate conclusions, and the occasional realization that something I thought would work did not. That's also a more accurate record of how the project has actually developed.
