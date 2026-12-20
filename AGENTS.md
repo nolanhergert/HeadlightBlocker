@@ -3,6 +3,10 @@
 Read `docs/project-brief.md` when available. Update it when a
 decision changes or an experiment overturns an assumption.
 
+Clarify with the appropriate code owner if any questions come up that 
+aren't able to be resolved from the above document or requirements. More than
+three questions is fine!
+
 ## Write for people
 
 Keep code and documentation short enough to review. Lead with the question,
