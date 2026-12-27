@@ -4,6 +4,8 @@ There's been a lot of interesting ideas coming out of the LLMs...
 ### Camera chip
 Make a custom camera chip using wafer space. 
   * Can put gold bumps on it and mount it on the back of the pcb, facing forwards (with a hole in the PCB). This way you don't have to do solder balls on the backside like a normal camera chip, which is more expensive (not sure how much)
+    * Min feasible JLCPCB spacing is .4mm in extreme limit (via in pad), up to .65mm (fairly standard stuff). I would need this many pins: LCDs: 5 or 6? Solar panel: 1, battery: 1, external power, 1, debugging, 1. So, 10 balls? Gemini thinks that that is still compatible with a 1x1mm camera in the center and having balls around the edges of a *quarter-slot* chip, crazy!
+    * Probably will need underfill for production, which increases complexity and cost. But it's solvable.
   * Pinhole lens can be made by cutting a ~50um hole with specialized laser (not xtool in shop, but potentially some places in hillsboro) potentially in the back of a small solar panel. Need to not have a cylindrical hole, but rather a cone shaped one so you don't limit your FOV.
   * Other optimizations are possible (like Chris Mullin's original chip) don't quite understand them yet.
   
