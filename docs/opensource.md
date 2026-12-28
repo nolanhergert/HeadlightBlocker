@@ -1,0 +1,47 @@
+## Why this project is open
+I'm interested in whether it's possible to build, sell, and support an affordable, practical pair of selective-dimming glasses.
+
+I'm also interested in understanding a lot of what is involved in bringing a physical product into existence, from the underlying physics and semiconductor design through manufacturing, distribution, customer support, and business economics.
+
+I'd like someone else to be able to explore those questions without having to repeat every experiment, spend the same amount of money, or make all the same mistakes.
+
+My intention is to publish as much of the design, research, manufacturing process, and business operation as reasonably possible, while respecting privacy, confidentiality, and other legitimate constraints.
+
+I welcome people building competing products, improving the design, or taking it in directions I haven't considered.
+
+I'd particularly like the project to remain useful and reproducible long after I've moved on to something else.
+
+
+## Nice LLM quips
+
+Ultimately, I think your project could benefit from a slightly unconventional definition of success.
+
+Imagine that ten years from now:
+- Affordable selective-dimming glasses exist.
+- Several manufacturers independently produce them.
+- Anyone can learn how they work.
+- Someone can reproduce the underlying technology without contacting you.
+- There's a comprehensive public account of the engineering challenges and their solutions.
+- You've learned an enormous amount about both engineering and entrepreneurship.
+- You're working on some completely unrelated problem that has captured your curiosity.
+You might have made very little money directly from HeadlightBlocker.
+
+Based on what you've told me, that sounds like an extraordinarily successful outcome.
+
+
+
+For example:
+
+```HeadlightBlocker is an attempt to build the simplest practical implementation of selective-dimming eyewear. Simplicity, low power consumption, reliability, affordability, and comprehensibility take precedence over feature completeness. Alternative approaches and forks are encouraged. The reference implementation is intentionally limited in scope.```
+
+That would give people permission to do interesting things without obligating you to accommodate them.
+
+Someone wants Bluetooth? Great, fork it.
+
+Someone wants an accompanying smartphone app? Fantastic.
+
+Someone wants to add object detection, recording, augmented reality, and cloud synchronization? Have fun!
+
+None of those things needs to enter your implementation.
+
+In fact, I find the idea of an entire modern electronic consumer product that a single engineer can understand, from photons entering the sensor to photons leaving the LCD, quite compelling in its own right.
