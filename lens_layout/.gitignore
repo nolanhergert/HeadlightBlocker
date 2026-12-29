@@ -1,0 +1,4 @@
+__pycache__/
+try/
+.pytest_cache/
+*.gds
