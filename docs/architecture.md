@@ -14,4 +14,4 @@ Likely go with a pinhole lens for simplicity, although having multiple pinhole a
 
 
 ### LCD
-Super important, regardless of camera chip used. Guest host is ideal, and apparently a 4-6x contrast difference is possible (80% VLT to 20% VLT or a little lower, both of which are required to be useful and legal for nighttime driving). Of course it makes sense to have one be darker for daytime, but that will likely need to be a separate design.
+Super important, regardless of camera chip used. Guest host is ideal, and apparently a 4-6x contrast difference is possible (80% VLT to 20% VLT or a little lower, both of which are required to be useful and legal for nighttime driving). Of course it makes sense to have one be darker for daytime, but that will likely need to be a dimmer starting VLT.
