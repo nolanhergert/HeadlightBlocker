@@ -11,6 +11,7 @@ I welcome people building competing products, improving the design, or taking it
 
 I'd particularly like the project to remain useful and reproducible long after I've moved on to something else. However, I need to price it in a way that allows for modest R&D expenses, support, certification, etc. My philosophy aligns quite well with Liang Wenfeng's May 2026 talk (https://liangwenfeng.art/index.en), where I'm hoping being this open and showing restraint as to profits and general bad behavior will encourage more product adoption and encourage others to do the same.
 
+Because of the required safety of the product (driving at full speed at night down the freeway with glasses that can nearly completely block your vision), it feels correct to be able to verify that the item *you* are holding in your hands is the exact one intended by the maintainers of this repo. I'm not sure how best to do that yet (probably need a secure website, plus some fuses burned on silicon that aren't easily duplicated, plus a way for the product to communicate with the website for attestation), but that seems like a useful feature.
 
 ## Nice LLM quips
 
