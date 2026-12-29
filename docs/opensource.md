@@ -9,7 +9,7 @@ My intention is to publish as much of the design, research, manufacturing proces
 
 I welcome people building competing products, improving the design, or taking it in directions I haven't considered.
 
-I'd particularly like the project to remain useful and reproducible long after I've moved on to something else.
+I'd particularly like the project to remain useful and reproducible long after I've moved on to something else. However, I need to price it in a way that allows for modest R&D expenses, support, certification, etc. My philosophy aligns quite well with Liang Wenfeng's May 2026 talk (https://liangwenfeng.art/index.en), where I'm hoping being this open and showing restraint as to profits and general bad behavior will encourage more product adoption and encourage others to do the same.
 
 
 ## Nice LLM quips
