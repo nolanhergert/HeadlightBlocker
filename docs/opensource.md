@@ -13,6 +13,8 @@ I'd particularly like the project to remain useful and reproducible long after I
 
 Because of the required safety of the product (driving at full speed at night down the freeway with glasses that can nearly completely block your vision), it feels correct to be able to verify that the item *you* are holding in your hands is the exact one intended by the maintainers of this repo. I'm not sure how best to do that yet (probably need a secure website, plus some fuses burned on silicon that aren't easily duplicated, plus a way for the product to communicate with the website for attestation), but that seems like a useful feature.
 
+You can't help but support the project because it's the cheapest and the most transparent and ideally the best and the most robust and reliable and all that stuff. Interesting.
+
 ## Nice LLM quips
 
 Ultimately, I think your project could benefit from a slightly unconventional definition of success.
