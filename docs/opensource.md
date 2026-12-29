@@ -1,5 +1,5 @@
 ## Why this project is open
-I'm interested in whether it's possible to build, sell, and support an affordable, practical pair of selective-dimming glasses.
+I'm interested in whether it's possible to build, sell, and support an affordable, practical pair of glare blocking selective-dimming glasses.
 
 I'm also interested in understanding a lot of what is involved in bringing a physical product into existence, from the underlying physics and semiconductor design through manufacturing, distribution, customer support, and business economics.
 
@@ -7,9 +7,9 @@ I'd like someone else to be able to explore those questions without having to re
 
 My intention is to publish as much of the design, research, manufacturing process, and business operation as reasonably possible, while respecting privacy, confidentiality, and other legitimate constraints.
 
-I welcome people building competing products, improving the design, or taking it in directions I haven't considered.
+I welcome people building competing products, improving the design, or taking it in directions I haven't considered. However, this project will likely remain laser focused on making an affordable, minimal device that is human-mounted.
 
-I'd particularly like the project to remain useful and reproducible long after I've moved on to something else. However, I need to price it in a way that allows for modest R&D expenses, support, certification, etc. My philosophy aligns quite well with Liang Wenfeng's May 2026 talk (https://liangwenfeng.art/index.en), where I'm hoping being this open and showing restraint as to profits and general bad behavior will encourage more product adoption and encourage others to do the same.
+I'd particularly like the project to remain useful and reproducible long after I've moved on to something else. However, I need to price it in a way that allows for modest R&D expenses, support, certification, etc. My philosophy aligns quite well with Liang Wenfeng's May 2026 talk (https://liangwenfeng.art/index.en), where I'm hoping being open and showing restraint as to profits and general bad behavior will encourage more product adoption and encourage others to do the same.
 
 Because of the required safety of the product (driving at full speed at night down the freeway with glasses that can nearly completely block your vision), it feels correct to be able to verify that the item *you* are holding in your hands is the exact one intended by the maintainers of this repo. I'm not sure how best to do that yet (probably need a secure website, plus some fuses burned on silicon that aren't easily duplicated, plus a way for the product to communicate with the website for attestation), but that seems like a useful feature.
 
