@@ -1,5 +1,7 @@
 
 # Prototype
+
+## Camera
 HM0360 has existing flat flex breakouts for $10. Good enough
 
 ## Glasses Lens
