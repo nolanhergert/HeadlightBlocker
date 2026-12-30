@@ -1,7 +1,7 @@
 # Lens layout
 
 **Question:** how should the electrodes of one lens be shaped, so the whole lens can darken
-and the pattern stays as invisible as possible?
+and the pattern stays as invisible and intuitive as possible?
 
 **Approach:** each electrode is one brush stroke that starts at the driver chips by the nose
 and sweeps across the lens. Front and back glass each have their own strokes; a pixel is where
