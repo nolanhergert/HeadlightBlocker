@@ -1,7 +1,8 @@
-numpy
-scipy
-shapely>=2
-matplotlib
-jax[cpu]
-gdstk
-pytest
+# Exact versions, so a changed result means changed code.
+gdstk==1.0.3
+jax==0.12.2
+matplotlib==3.11.2
+numpy==2.5.3
+pytest==9.1.1
+scipy==1.18.1
+shapely==2.2.0
