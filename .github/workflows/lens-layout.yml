@@ -1,0 +1,72 @@
+# Checks for lens_layout/.
+#   tests      about a minute, on every pull request that touches the lens layout
+#   full-run   designs a lens from scratch; only when someone presses "Run workflow"
+#
+# Security: runs on pull_request (never pull_request_target), may only read the repository,
+# uses no secrets, and pins every action to an exact commit.
+name: Lens layout
+
+on:
+  pull_request:
+    paths: ["lens_layout/**", ".github/workflows/lens-layout.yml"]
+  push:
+    branches: [main]
+    paths: ["lens_layout/**", ".github/workflows/lens-layout.yml"]
+  workflow_dispatch:
+    inputs:
+      front: {description: Front strokes (at most 40), type: number, default: 32}
+      back: {description: Back strokes (at most 40), type: number, default: 36}
+      steps: {description: Wiggle optimizer steps, type: number, default: 12000}
+
+permissions:
+  contents: read
+
+concurrency:                    # a newer push replaces the tests of the older one
+  group: lens-layout-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    working-directory: lens_layout
+
+jobs:
+  tests:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1        # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0    # v7.1.0
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: lens_layout/requirements.txt}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q --durations=5
+
+  full-run:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      FRONT: ${{ inputs.front }}
+      BACK: ${{ inputs.back }}
+      STEPS: ${{ inputs.steps }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1        # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0    # v7.1.0
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: lens_layout/requirements.txt}
+      - run: pip install -r requirements.txt
+      - run: python s2_warp.py --folder try --count "$FRONT" "$BACK"
+      - run: python s4_wiggle.py --folder try --steps "$STEPS"
+      - run: python s6_report.py --folder try
+      - name: Show the new report beside the saved design's
+        run: |
+          {
+            echo '## New design'; echo '```'; cat try/6_report.txt; echo '```'
+            echo '## Saved design'; echo '```'; cat design/6_report.txt; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Fail if the new lens has shorts, breaks or thin traces
+        run: python s5_cut.py --folder try
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: {name: lens-design, path: lens_layout/try, retention-days: 30}
