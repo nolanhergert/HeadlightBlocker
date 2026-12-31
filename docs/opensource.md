@@ -16,6 +16,7 @@ Because of the required safety of the product (driving at full speed at night do
 You can't help but support the project because it's the cheapest and the most transparent and ideally the best and the most robust and reliable and all that stuff. Interesting.
 
 ## Nice LLM quips
+### Success
 
 Ultimately, I think your project could benefit from a slightly unconventional definition of success.
 
@@ -31,8 +32,21 @@ You might have made very little money directly from HeadlightBlocker.
 
 Based on what you've told me, that sounds like an extraordinarily successful outcome.
 
+I wouldn't spend much more time worrying about hypothetical companies being discouraged by your openness until you've actually encountered one. I'd periodically test that assumption in conversations with potential partners.
 
+And I'd make peace with the possibility that someone could take everything you've published, improve it privately, and become the dominant manufacturer.
 
+There's an interesting asymmetry in your situation.
+
+If a competitor fails because your product is better, you've succeeded.
+
+If your product fails because a competitor has made something genuinely better and more affordable, you've also succeeded.
+
+The outcome I'd be most concerned about is everyone failing because nobody was willing or able to bridge the gap between an interesting invention and an attractive, reliable, economically viable product.
+
+That's where I'd concentrate your efforts.
+
+### Focus
 For example:
 
 ```HeadlightBlocker is an attempt to build the simplest practical implementation of selective-dimming eyewear. Simplicity, low power consumption, reliability, affordability, and comprehensibility take precedence over feature completeness. Alternative approaches and forks are encouraged. The reference implementation is intentionally limited in scope.```
