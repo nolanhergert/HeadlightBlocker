@@ -40,6 +40,13 @@ Experiment in a copy, so the saved design stays put:
     python s5_cut.py --folder try
     python s6_report.py --folder try
 
+## Automatic checks
+
+GitHub runs the tests on every pull request that touches this folder. To design a lens from
+scratch there, open Actions, Lens layout, **Run workflow**. It shows the new report beside the
+saved one, keeps the pictures and mask file for 30 days, and fails only if the lens has
+fabrication problems. Whether the optics got better is for a person to judge.
+
 ## Words used in the code
 
 - **gap line**: the 50 um strip without ITO between two strokes
