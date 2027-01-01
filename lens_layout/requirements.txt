@@ -1,0 +1,7 @@
+numpy
+scipy
+shapely>=2
+matplotlib
+jax[cpu]
+gdstk
+pytest
